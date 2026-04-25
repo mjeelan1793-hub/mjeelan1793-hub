@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Jeelan 👋
 
-<!--
-**mjeelan1793-hub/mjeelan1793-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+* 3rd Year CSE Student
+* Interested in Full Stack Development & AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+* Frontend: HTML, CSS, JavaScript
+* Backend: Node.js, Express
+* Database: MongoDB
+
+## 🔥 Projects (Updating Soon)
+
+* Campus Marketplace App
+* AI-based Project
+
+## 📫 Contact
+
+* Email: [mjeelan1793@gmail.com)
+* LinkedIn: ()
